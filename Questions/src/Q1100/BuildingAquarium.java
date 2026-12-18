@@ -10,12 +10,14 @@ public class BuildingAquarium {
             int n = sc.nextInt();
             int x = sc.nextInt();
             int[] arr = new int[n];
+            int max = 0;
             for (int i = 0; i < n; i++) {
                 arr[i] = sc.nextInt();
+                max = Math.max(arr[i], max);
             }
 
             int l = 0;
-            int h = x+1;
+            int h = x+max;
             int ans = 0;
 
             while (l <= h) {
